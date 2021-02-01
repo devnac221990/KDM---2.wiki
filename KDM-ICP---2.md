@@ -4,7 +4,7 @@ Answer:
 The source code provided in the above question made us understand the use of APIs like StanfordCoreNLP and to use the API for pre-processing the data.
 
 
-## 2.For this ICP, use the input text below and generate the following NLP tasks using the python libraries (nltk, genism, textbolb,  etc)Note:  For these task don’t use the CoreNLP API, but use the python libraries. Input: ‘Xi Jinping is a Chinese politician who has served as General Secretary of the Chinese Communist Party (CCP) and Chairman of the Central Military Commission (CMC) since 2012, and President of the People's Republic of China (PRC) since 2013. He has been the paramount leader of China, the most prominent political leader in the country, since 2012. The son of Chinese Communist veteran Xi Zhongxun, he was exiled to rural Yanchuan County as a teenager following his father's purge during the Cultural Revolutionandlived in a cave in the village of Liangjiahe, where he joined the CCP and worked as the party secretary.’
+## 2.For this ICP, use the input text below and generate the following NLP tasks using the python libraries (nltk, genism, textbolb,  etc)Note:  For this task don’t use the CoreNLP API, but use the python libraries. Input: ‘Xi Jinping is a Chinese politician who has served as General Secretary of the Chinese Communist Party (CCP) and Chairman of the Central Military Commission (CMC) since 2012, and President of the People's Republic of China (PRC) since 2013. He has been the paramount leader of China, the most prominent political leader in the country, since 2012. The son of Chinese Communist veteran Xi Zhongxun, he was exiled to rural Yanchuan County as a teenager following his father's purge during the Cultural Revolutionandlived in a cave in the village of Liangjiahe, where he joined the CCP and worked as the party secretary.’
 
 Answer: 
 The assignment encompassed performing the following task on the given input text:
@@ -77,9 +77,10 @@ Liangjiahe    GPE
 CCP           ORG
 
 c. Coreference resolution
+Coreference Resolution is essential in identifying the different pronouns in the sentences are referring to which identity or person in the given text data. I machine learning this plays a very important role to summarize a huge text data which would be referring to an individual by using different pronouns.
 
 d. Lemmatization
-Lemmatization is used to get the lemma or the root word. It is produced by Lemmatizers it doesn't truncate the word as seen in stemming, but preserves the context of the word
+Lemmatization is used to get the lemma or the root word. It is produced by Lemmatizers it doesn't truncate the word as seen in stemming but preserves the context of the word
 
 ## Code Snippet:
 #import the libraries
