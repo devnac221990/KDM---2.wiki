@@ -37,7 +37,7 @@ sample_tags = get_pos_tags(sample_words)
 
 [[('Xi', 'NN')], [('Jinping', 'VBG')], [('is', 'VBZ')], [('a', 'DT')], [('Chinese', 'JJ')], [('politician', 'NN')], [('who', 'WP')], [('has', 'VBZ')], [('served', 'VBD')], [('as', 'IN')]
 
-b) Named entity recognizer (NER)
+## b) Named entity recognizer (NER)
  NER is a useful tool to understand the entities being addressed in a sentence. It identifies the person, location, time, organisation, country etc.
 
 ![Alt text](https://github.com/devnac221990/KDM---2/blob/main/Documentation/Screenshots/SS%203%20Name%20entity%20Recognition%20NER.JPG?raw=true "NER")
@@ -80,12 +80,12 @@ the Cultural Revolutionandlived  EVENT
 Liangjiahe    GPE
 CCP           ORG
 
-# c. Coreference resolution
+## c. Coreference resolution
 Coreference Resolution is essential in identifying the different pronouns in the sentences are referring to which identity or person in the given text data. I machine learning this plays a very important role to summarize a huge text data which would be referring to an individual by using different pronouns.
 
 ![Alt text](https://github.com/devnac221990/KDM---2/blob/main/Documentation/Screenshots/Coreference%201.JPG?raw=true "Coreference Resolution")
 
-# d. Lemmatization
+## d. Lemmatization
 Lemmatization is used to get the lemma or the root word. It is produced by Lemmatizers it doesn't truncate the word as seen in stemming but preserves the context of the word
 
 ![Alt text](https://github.com/devnac221990/KDM---2/blob/main/Documentation/Screenshots/SS%202%20Tokenization%20and%20lemmatization.JPG?raw=true "Lemmatization") 
@@ -118,7 +118,7 @@ father => father
 purge => purge
 during => during
 
-# e. Parsing
+## e. Parsing
 Parsing helps in deriving the syntactic structure of the sentence. 
 
 ![Alt text](https://github.com/devnac221990/KDM---2/blob/main/Documentation/Screenshots/SS%206%20Text%20Parsing.JPG?raw=true "Text Parsing") 
