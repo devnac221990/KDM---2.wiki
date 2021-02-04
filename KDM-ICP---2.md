@@ -81,9 +81,11 @@ Liangjiahe    GPE
 CCP           ORG
 
 ## c. Coreference resolution
-Coreference Resolution is essential in identifying the different pronouns in the sentences are referring to which identity or person in the given text data. I machine learning this plays a very important role to summarize a huge text data which would be referring to an individual by using different pronouns.
+Coreference Resolution is essential in identifying the different pronouns in the sentences are referring to which identity or person in the given text data. I machine learning this plays a very important role to summarize a huge text data which would be referring to an individual by using different pronouns. 
 
-![Alt text](https://github.com/devnac221990/KDM---2/blob/main/Documentation/Screenshots/Coreference%201.JPG?raw=true "Coreference Resolution")
+![Alt text](https://github.com/devnac221990/KDM---2/blob/main/Documentation/Screenshots/SS%207%20Coreference%20Resolution%201.JPG?raw=true "Coreference Resolution")
+
+![Alt text](https://github.com/devnac221990/KDM---2/blob/main/Documentation/Screenshots/SS%207%20Coreference%20Resolution.JPG?raw=true "Coreference Resolution")
 
 ## d. Lemmatization
 Lemmatization is used to get the lemma or the root word. It is produced by Lemmatizers it doesn't truncate the word as seen in stemming but preserves the context of the word
