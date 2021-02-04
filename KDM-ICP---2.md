@@ -1,10 +1,10 @@
-# 1.Download the source code from the following link and make sure you can run it and understand it.
+## 1.Download the source code from the following link and make sure you can run it and understand it.
 
 Answer: 
 The source code provided in the above question made us understand the use of APIs like StanfordCoreNLP and to use the API for pre-processing the data.
 
 
-# 2.For this ICP, use the input text below and generate the following NLP tasks using the python libraries (nltk, genism, textbolb,  etc)Note:  For this task don’t use the CoreNLP API, but use the python libraries. Input: ‘Xi Jinping is a Chinese politician who has served as General Secretary of the Chinese Communist Party (CCP) and Chairman of the Central Military Commission (CMC) since 2012, and President of the People's Republic of China (PRC) since 2013. He has been the paramount leader of China, the most prominent political leader in the country, since 2012. The son of Chinese Communist veteran Xi Zhongxun, he was exiled to rural Yanchuan County as a teenager following his father's purge during the Cultural Revolutionandlived in a cave in the village of Liangjiahe, where he joined the CCP and worked as the party secretary.’
+## 2.For this ICP, use the input text below and generate the following NLP tasks using the python libraries (nltk, genism, textbolb,  etc)Note:  For this task don’t use the CoreNLP API, but use the python libraries. Input: ‘Xi Jinping is a Chinese politician who has served as General Secretary of the Chinese Communist Party (CCP) and Chairman of the Central Military Commission (CMC) since 2012, and President of the People's Republic of China (PRC) since 2013. He has been the paramount leader of China, the most prominent political leader in the country, since 2012. The son of Chinese Communist veteran Xi Zhongxun, he was exiled to rural Yanchuan County as a teenager following his father's purge during the Cultural Revolutionandlived in a cave in the village of Liangjiahe, where he joined the CCP and worked as the party secretary.’
 
 Answer: 
 The assignment encompassed performing the following task on the given input text:
@@ -16,7 +16,7 @@ c.Co-reference resolution
 d.Lemmatization
 e.Parsing
 
-a) Part-of-speech 
+## a) Part-of-speech 
 
 The pos tagger is used to understand and marking the words in the input text and marking the word based on the corresponding part of the speech. This defines the relations of the adjecent words in the text. 
 
