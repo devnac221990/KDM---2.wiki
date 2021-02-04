@@ -20,6 +20,8 @@ a) Part-of-speech
 
 The pos tagger is used to understand and marking the words in the input text and marking the word based on the corresponding part of the speech. This defines the relations of the adjecent words in the text. 
 
+![Alt text](https://github.com/devnac221990/KDM---2/blob/main/Documentation/Screenshots/SS%205%20POS%20Tagger.JPG?raw=true "POS Tagging")
+
 # Source code snippet: 
 
 nltk.download('averaged_perceptron_tagger')
